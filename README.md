@@ -90,7 +90,7 @@ These filters allow users to explore the dashboard based on their selected requi
 
 ## 📸 Dashboard Screenshot
 
-[E-Commerce Sales Dashboard](Screenshots/Ecommerce Sales Dashboard.png)
+Screenshot/Ecommerce Sales Dashboard.png
 
 
 ## 📁 Project Structure
