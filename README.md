@@ -92,7 +92,6 @@ These filters allow users to explore the dashboard based on their selected requi
 
 ![E-commerce Sales Dashboard](Screenshot/E-commerce Sales Dashboard.png)
 
-
 ## 📁 Project Structure
 
 ```text
@@ -129,6 +128,8 @@ The detailed project report is available here:
 **Dhanashree Selokar**
 
 Aspiring Data Analyst | Power BI | SQL | Excel | Python
+
+README.md
 
 
 
