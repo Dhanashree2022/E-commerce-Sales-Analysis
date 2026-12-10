@@ -1,4 +1,3 @@
-# E-commerce-Sales-Analysis
 # 🛒 E-Commerce Sales Analysis | Power BI Dashboard
 
 ## 📌 Project Overview
@@ -90,7 +89,10 @@ These filters allow users to explore the dashboard based on their selected requi
 
 ## 📸 Dashboard Screenshot
 
-![E-commerce Sales Dashboard](Screenshot/E-commerce Sales Dashboard.png)
+
+```markdown
+![E-Commerce Sales Dashboard](Screenshot/Ecommerce Sales Dashboard.png)
+```
 
 ## 📁 Project Structure
 
@@ -98,11 +100,11 @@ These filters allow users to explore the dashboard based on their selected requi
 E-Commerce-Sales-Analysis/
 │
 ├── README.md
-├── E-Commerce-Project-Report.pdf
-├── E-Commerce-Sales-Dashboard.pbix
+├── E-Commerce Sales Project Report.pdf
+├── E-Commerce Sales Dashboard.pbix
 │
 └── Screenshots/
-    └── ecommerce-sales-dashboard.png
+    └── Ecommerce Sales Dashboard.png
 ```
 
 ## 📄 Project Documentation
@@ -128,6 +130,4 @@ The detailed project report is available here:
 **Dhanashree Selokar**
 
 Aspiring Data Analyst | Power BI | SQL | Excel | Python
-
-.md
 
