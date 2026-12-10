@@ -129,7 +129,5 @@ The detailed project report is available here:
 
 Aspiring Data Analyst | Power BI | SQL | Excel | Python
 
-README.md
-
-
+.md
 
