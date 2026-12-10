@@ -89,14 +89,12 @@ These filters allow users to explore the dashboard based on their selected requi
 
 ## 📸 Dashboard Screenshot
 
+![E-Commerce Sales Dashboard](./Dashboard.png)
 
-```markdown
-![E-Commerce Sales Dashboard](Screenshot/Ecommerce Sales Dashboard.png)
-```
 
 ## 📁 Project Structure
 
-```text
+
 E-Commerce-Sales-Analysis/
 │
 ├── README.md
@@ -105,7 +103,7 @@ E-Commerce-Sales-Analysis/
 │
 └── Screenshots/
     └── Ecommerce Sales Dashboard.png
-```
+
 
 ## 📄 Project Documentation
 
