@@ -90,11 +90,8 @@ These filters allow users to explore the dashboard based on their selected requi
 
 ## 📸 Dashboard Screenshot
 
-Add your dashboard screenshot inside the `Screenshots` folder and use the following Markdown:
+[E-Commerce Sales Dashboard](Screenshots/Ecommerce Sales Dashboard.png)
 
-```markdown
-![E-Commerce Sales Dashboard](Screenshots/ecommerce-sales-dashboard.png)
-```
 
 ## 📁 Project Structure
 
